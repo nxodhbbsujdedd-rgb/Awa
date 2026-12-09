@@ -1,0 +1,12 @@
+{
+  "name": "شاشة لينك",
+  "description": "مشاركة شاشة الجوال مع الكمبيوتر فوراً عبر رابط آمن مع إخفاء تلقائي عند انقطاع الإنترنت واستئناف مباشر عند عودته.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
